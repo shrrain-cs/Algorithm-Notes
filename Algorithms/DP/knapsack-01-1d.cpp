@@ -30,7 +30,7 @@ signed main() {
     cin >> n >> v;
     weight.resize(n+1);
     value.resize(n+1);
-    dp.resize(n+1,0);  // 初始化为0，方便状态转移
+    dp.resize(v+1,0);  // 初始化为0，方便状态转移
     for (int i = 1 ; i <= n ; i ++) {
         cin >> weight[i] >> value[i];
     }
